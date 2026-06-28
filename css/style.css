@@ -1,0 +1,330 @@
+/* ==========================
+   CSS RESET
+========================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   ROOT VARIABLES
+========================== */
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #1f2937;
+    --background-color: #f8f9fa;
+    --white: #ffffff;
+    --text-color: #333333;
+    --border-color: #dddddd;
+
+    --font-family: Arial, Helvetica, sans-serif;
+
+    --container-width: 1200px;
+
+    --transition: 0.3s ease;
+}
+
+/* ==========================
+   GLOBAL
+========================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* ==========================
+   ACCESSIBILITY
+========================== */
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: #000;
+    color: #fff;
+    padding: 12px 18px;
+    z-index: 1000;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+}
+
+/* Visible Keyboard Focus */
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    background: var(--secondary-color);
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ==========================
+   NAVIGATION
+========================== */
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+}
+
+nav a:hover,
+nav a:focus {
+    color: #ffd43b;
+}
+
+/* ==========================
+   MAIN
+========================== */
+
+main {
+    max-width: var(--container-width);
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+section {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+section p {
+    font-size: 18px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    margin-top: 40px;
+    background: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 768px) {
+
+    nav ul {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    section {
+
+        padding: 25px;
+
+    }
+
+    h1 {
+
+        font-size: 28px;
+
+    }
+
+    h2 {
+
+        font-size: 24px;
+
+    }
+
+}
+/* ==========================
+   SKILLS PAGE
+========================== */
+
+.skills-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 30px;
+
+}
+
+.skill-card {
+
+    background: white;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 10px;
+
+    padding: 25px;
+
+}
+
+.skill-card h3 {
+
+    color: var(--primary-color);
+
+    margin-bottom: 15px;
+
+}
+
+.skill-card label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-weight: bold;
+
+}
+
+.skill-card progress {
+
+    width: 100%;
+
+    height: 20px;
+
+    margin-bottom: 10px;
+
+}
+
+.skill-card p {
+
+    text-align: right;
+
+    font-weight: bold;
+
+}
+/* ==========================
+   CONTACT PAGE
+========================== */
+
+form {
+
+    margin-top: 30px;
+
+}
+
+.form-group {
+
+    margin-bottom: 20px;
+
+}
+
+.form-group label {
+
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+}
+
+.form-group input,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+}
+
+.form-group textarea {
+
+    resize: vertical;
+
+}
+
+button {
+
+    background: var(--primary-color);
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 24px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+button:hover,
+button:focus {
+
+    background: var(--secondary-color);
+
+}
